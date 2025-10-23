@@ -11,7 +11,7 @@ declare(strict_types = 1);
 
 namespace MonedaPay\MonedaPay\Model;
 
-readonly class Encryption extends \MonedaPay\MonedaPayLib\Service\Encryption
+class Encryption extends \MonedaPay\MonedaPayLib\Service\Encryption
 {
     /**
      * @param \MonedaPay\MonedaPay\Model\Config $configuration Module configuration service
@@ -25,6 +25,8 @@ readonly class Encryption extends \MonedaPay\MonedaPayLib\Service\Encryption
     /**
      * Generate hash
      *
+     * @param string $message The message to hash
+     * @return string The generated hash
      * @throws \MonedaPay\MonedaPayLib\Exception\ConfigurationException|\Magento\Framework\Exception\NoSuchEntityException
      */
     public function generate(string $message): string

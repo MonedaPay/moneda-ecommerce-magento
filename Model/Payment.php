@@ -98,8 +98,7 @@ class Payment
     protected function setOrderParams(
         OrderInterface                $order,
         CreatePaymentRequestInterface &$request
-    ): void
-    {
+    ): void {
         $callbackUrl = $this->urlBuilder->getUrl(
             'moneda_pay/payment/status'
         );
@@ -114,7 +113,7 @@ class Payment
     /**
      * Log Info
      *
-     * @param $data
+     * @param mixed $data Data to log
      * @return void
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */

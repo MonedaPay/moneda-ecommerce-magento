@@ -36,6 +36,8 @@ class ValidateConfigOrderStatus implements DataPatchInterface, NonTransactionabl
     }
 
     /**
+     * Get patch dependencies.
+     *
      * @return array|string[]
      */
     public static function getDependencies(): array
@@ -44,6 +46,8 @@ class ValidateConfigOrderStatus implements DataPatchInterface, NonTransactionabl
     }
 
     /**
+     * Get patch aliases.
+     *
      * @return array|string[]
      */
     public function getAliases(): array
@@ -52,6 +56,8 @@ class ValidateConfigOrderStatus implements DataPatchInterface, NonTransactionabl
     }
 
     /**
+     * Apply the patch to validate and fix order status configuration.
+     *
      * @return $this|\MonedaPay\MonedaPay\Setup\Patch\Data\ValidateConfigOrderStatus
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      * @throws \Exception

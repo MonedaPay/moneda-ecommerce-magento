@@ -23,6 +23,7 @@ class PlaceOrder implements Response
 
     /**
      * Get Payment Url
+     *
      * @return string
      */
     public function getPaymentUrl(): string
@@ -31,7 +32,7 @@ class PlaceOrder implements Response
     }
 
     /**
-     * Set Payment Url
+     * Set Payment Url.
      *
      * @param string $paymentUrl
      * @return void
