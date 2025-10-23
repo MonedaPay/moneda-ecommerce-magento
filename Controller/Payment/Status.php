@@ -36,6 +36,11 @@ class Status implements HttpGetActionInterface, CsrfAwareActionInterface
     ) {
     }
 
+    /**
+     * Execute payment status page action.
+     *
+     * @return \Magento\Framework\View\Result\Page|\Magento\Framework\Controller\Result\Redirect
+     */
     public function execute()
     {
         $redirect = $this->resultFactory->create(ResultFactory::TYPE_REDIRECT);

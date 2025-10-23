@@ -13,6 +13,7 @@ namespace MonedaPay\MonedaPay\Logger;
 
 use Magento\Framework\Logger\Handler\Base;
 use Monolog\Logger as MonologLogger;
+use Monolog\LogRecord;
 
 class CriticalHandler extends Base
 {
@@ -25,10 +26,10 @@ class CriticalHandler extends Base
     /**
      * Is Handling
      *
-     * @param array $record
+     * @param LogRecord $record
      * @return bool
      */
-    public function isHandling(array $record): bool
+    public function isHandling(LogRecord $record): bool
     {
         return $record['level'] == $this->level;
     }

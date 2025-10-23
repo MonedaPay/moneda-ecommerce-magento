@@ -1,21 +1,27 @@
 {
-  "name": "moneda/moneda-ecommerce-magento",
-  "version": "1.0.0",
+  "name": "ari10/ari10-ecommerce-magento",
+  "description": "Ari10 Payment Gateway for Magento 2 - Secure cryptocurrency payment processing",
+  "version": "1.0.2",
+  "license": "OSL-3.0",
+  "type": "magento2-module",
+  "keywords": ["magento2", "payment", "gateway", "cryptocurrency", "ari10"],
   "authors": [
     {
-      "name": "qoliber",
-      "email": "info@qoliber.com"
+      "name": "Ari10",
+      "email": "marketplace@ari10.com"
     }
   ],
-  "type": "magento2-module",
+  "support": {
+    "email": "marketplace@ari10.com"
+  },
   "require": {
-    "php": ">=8.1",
-    "magento/framework": "*",
-    "magento/module-payment": "*",
-    "magento/module-checkout": "*",
-    "magento/module-sales": "*",
-    "monolog/monolog": "*",
-    "moneda/moneda-ecommerce-common": "*"
+    "php": ">=8.1.0",
+    "magento/framework": ">=103.0",
+    "magento/module-payment": ">=100.4",
+    "magento/module-checkout": ">=100.4",
+    "magento/module-sales": ">=103.0",
+    "monolog/monolog": "^2.0||^3.0",
+    "moneda/moneda-ecommerce-common": "^1.1"
   },
   "autoload": {
     "files": [
@@ -24,5 +30,6 @@
     "psr-4": {
       "MonedaPay\\MonedaPay\\": ""
     }
-  }
+  },
+  "minimum-stability": "stable"
 }

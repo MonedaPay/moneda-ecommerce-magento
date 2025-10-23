@@ -21,7 +21,7 @@ use Magento\Store\Model\StoreManagerInterface;
 class Config implements ConfigInterface
 {
     /** @var string */
-    const XML_PATH_MONEDA_PAY = 'payment/moneda_pay/';
+    public const XML_PATH_MONEDA_PAY = 'payment/moneda_pay/';
 
     /**
      * @param \Magento\Framework\App\Config\ScopeConfigInterface $scopeConfig
@@ -36,7 +36,7 @@ class Config implements ConfigInterface
     /**
      * Get Merchant ID
      *
-     * @param $storeId
+     * @param mixed $storeId Store ID
      * @return string|null
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */
@@ -48,9 +48,9 @@ class Config implements ConfigInterface
     /**
      * Get Config Value
      *
-     * @param $field
-     * @param $storeId
-     * @param string $pathPrefix
+     * @param mixed $field Configuration field name
+     * @param mixed $storeId Store ID
+     * @param string $pathPrefix Configuration path prefix
      * @return mixed
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */
@@ -73,7 +73,7 @@ class Config implements ConfigInterface
     /**
      * Get Shop ID
      *
-     * @param $storeId
+     * @param mixed $storeId Store ID
      * @return string|null
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */
@@ -85,7 +85,7 @@ class Config implements ConfigInterface
     /**
      * Get Environment
      *
-     * @param $storeId
+     * @param mixed $storeId Store ID
      * @return \MonedaPay\MonedaPayLib\Enum\Environment|null
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */
@@ -99,7 +99,7 @@ class Config implements ConfigInterface
     /**
      * Get Order Status
      *
-     * @param $storeId
+     * @param mixed $storeId Store ID
      * @return mixed
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */
@@ -111,7 +111,7 @@ class Config implements ConfigInterface
     /**
      * Get Sort Order
      *
-     * @param $storeId
+     * @param mixed $storeId Store ID
      * @return int
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */
@@ -133,6 +133,7 @@ class Config implements ConfigInterface
 
     /**
      * Get Hmac Replacement
+     *
      * @return string|null
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */
@@ -158,7 +159,7 @@ class Config implements ConfigInterface
     /**
      * Get Api Secret
      *
-     * @param $storeId
+     * @param mixed $storeId Store ID
      * @return string|null
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */
@@ -180,7 +181,7 @@ class Config implements ConfigInterface
     /**
      * Get Secure Url of the store
      *
-     * @param $storeId
+     * @param mixed $storeId Store ID
      * @return string|null
      * @throws \Magento\Framework\Exception\NoSuchEntityException
      */

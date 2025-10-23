@@ -22,12 +22,12 @@ class MonedaPay extends AbstractMethod
     protected $_code = self::CODE;
 
     /**
-     * is Available
+     * Check if payment method is available
      *
      * @param \Magento\Quote\Api\Data\CartInterface|null $quote
      * @return bool
      */
-    public function isAvailable(\Magento\Quote\Api\Data\CartInterface $quote = null): bool
+    public function isAvailable(?\Magento\Quote\Api\Data\CartInterface $quote = null): bool
     {
         return parent::isAvailable($quote);
     }
@@ -35,7 +35,7 @@ class MonedaPay extends AbstractMethod
     /**
      * Is Active
      *
-     * @param $storeId
+     * @param mixed $storeId Store ID
      * @return bool
      */
     public function isActive($storeId = null): bool

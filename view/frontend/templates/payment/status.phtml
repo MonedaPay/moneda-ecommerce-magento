@@ -8,13 +8,14 @@
  */
 
 /** @var $block \Magento\Framework\View\Element\Template */
+/** @var $escaper \Magento\Framework\Escaper */
 $orderId = $block->getRealOrderId();
 ?>
 <?php if ($orderId): ?>
-    <p><?= $block->escapeHtml(__('Order #') . $orderId) ?></p>
+    <p><?= $escaper->escapeHtml(__('Order #') . $orderId) ?></p>
 <?php endif ?>
-<p><?= __('Order is being processed') ?></p>
-<p><?= $block->escapeHtml(
+<p><?= $escaper->escapeHtml(__('Order is being processed')) ?></p>
+<p><?= $escaper->escapeHtml(
     __('Click <a href="%1">here</a> to continue shopping.', $block->getUrl('checkout/cart')),
     ['a']
 ) ?>
